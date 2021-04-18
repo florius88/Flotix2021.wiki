@@ -1,1 +1,1 @@
-Welcome to the Flotix2021 wiki!
+![](https://imgur.com/CaASqOb)
