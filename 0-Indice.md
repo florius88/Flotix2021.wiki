@@ -1,2 +1,0 @@
-![](https://raw.githubusercontent.com/wiki/florius88/Flotix2021/12_Docu_Final_Flor-Github/12_Docu_Final_Flor-Github-002.png)
-![](https://raw.githubusercontent.com/wiki/florius88/Flotix2021/12_Docu_Final_Flor-Github/12_Docu_Final_Flor-Github-003.png)
